@@ -1,0 +1,4 @@
+name: dev
+domain: dev.example.com
+replicas: 1
+image_tag: dev-latest

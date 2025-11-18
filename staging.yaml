@@ -1,0 +1,4 @@
+name: staging
+domain: staging.example.com
+replicas: 2
+image_tag: staging-latest

@@ -1,0 +1,4 @@
+name: prod
+domain: example.com
+replicas: 4
+image_tag: stable
